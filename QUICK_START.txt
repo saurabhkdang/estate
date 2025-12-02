@@ -1,0 +1,164 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    AGENT PROFILE FEATURE - QUICK START                       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 INSTALLATION (Choose ONE method):
+
+   Method 1: Browser Installation (Easiest)
+   ─────────────────────────────────────────
+   1. Open browser and go to:
+      http://localhost/estate/database/install_agent_profile.php
+   
+   2. Follow on-screen instructions
+   
+   3. Delete the installation file after success
+
+
+   Method 2: MySQL Command Line
+   ─────────────────────────────
+   mysql -u root -p property_bazzar < database/add_agent_profile_fields.sql
+
+
+   Method 3: phpMyAdmin
+   ────────────────────
+   1. Open phpMyAdmin
+   2. Select 'property_bazzar' database
+   3. Click 'SQL' tab
+   4. Copy contents of: database/add_agent_profile_fields.sql
+   5. Paste and click 'Go'
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 TESTING THE FEATURE:
+
+   For Agents:
+   ───────────
+   1. Login as an agent
+   2. Go to Dashboard
+   3. Click "My Profile" card
+   4. Fill in your information:
+      • Upload profile picture (JPG/PNG/WebP, max 5MB)
+      • Write your bio
+      • Add specialization
+      • Enter contact details
+      • Add office address
+      • Link social media
+   5. Click "Save Changes"
+
+
+   For Clients/Public:
+   ───────────────────
+   1. Visit: http://localhost/estate/public/find-agents.php
+   2. Browse agent profiles
+   3. Click "View Profile" to see full details
+   4. Contact agents via email or WhatsApp
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📁 NEW FILES CREATED:
+
+   ✓ agent/profile.php                    - Profile management page
+   ✓ agent/PROFILE_SETUP.md              - Detailed setup guide
+   ✓ public/agent-profile.php            - Public profile view page
+   ✓ database/add_agent_profile_fields.sql - Database migration
+   ✓ database/install_agent_profile.php   - Installation script
+   ✓ AGENT_PROFILE_FEATURE.md            - Complete documentation
+
+   📝 MODIFIED FILES:
+
+   ✓ agent/dashboard.php                 - Added "My Profile" link
+   ✓ public/find-agents.php              - Enhanced with profile info
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ NEW FEATURES:
+
+   Agent Dashboard:
+   ────────────────
+   • New "My Profile" quick action card
+   • Easy access to profile management
+
+   Agent Profile Page:
+   ───────────────────
+   • Upload profile picture
+   • Professional bio editor
+   • Specialization field
+   • Years of experience
+   • License number
+   • Phone & WhatsApp numbers
+   • Office address
+   • Website URL
+   • Social media links (LinkedIn, Facebook, Twitter)
+
+   Public Find Agents Page:
+   ────────────────────────
+   • Agent profile pictures
+   • Bio snippets
+   • Specialization display
+   • Experience years
+   • Active listings count
+   • Contact information
+   • WhatsApp direct messaging
+   • Social media links
+   • "View Profile" button
+
+   Agent Profile Detail Page:
+   ──────────────────────────
+   • Full agent biography
+   • Complete contact information
+   • Office address with map-ready format
+   • Social media profiles
+   • Recent property listings
+   • Statistics (listings, deals)
+   • Multiple contact options
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔒 SECURITY FEATURES:
+
+   ✓ Profile pictures validated (type & size)
+   ✓ Old pictures auto-deleted on update
+   ✓ Only agents can edit their own profiles
+   ✓ Email uniqueness enforced
+   ✓ XSS protection via output escaping
+   ✓ Only active agents displayed publicly
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚠️  TROUBLESHOOTING:
+
+   Profile picture not uploading?
+   ──────────────────────────────
+   • Check file size (max 5MB)
+   • Verify format (JPG, PNG, WebP only)
+   • Ensure directory exists: assets/images/uploads/profiles/
+   • Check directory permissions (755)
+
+   Changes not saving?
+   ───────────────────
+   • Look for validation errors at top of form
+   • Ensure email is unique
+   • Check database connection
+
+   Profile not visible?
+   ────────────────────
+   • Verify account is active (is_active = 1)
+   • Ensure profile data is saved
+   • Confirm database migration ran successfully
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION:
+
+   • AGENT_PROFILE_FEATURE.md  - Complete implementation guide
+   • agent/PROFILE_SETUP.md    - Detailed setup instructions
+   • This file                 - Quick reference
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 YOU'RE ALL SET!
+
+   After installation, agents can immediately start creating their profiles
+   and clients can browse and contact agents through the enhanced interface.
+
+═══════════════════════════════════════════════════════════════════════════════

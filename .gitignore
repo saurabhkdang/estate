@@ -1,0 +1,52 @@
+# Property Bazzar Platform - Git Ignore
+
+# Logs
+logs/*.log
+*.log
+
+# Environment configuration
+.env
+config/config.local.php
+
+# Uploaded files
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+assets/images/uploads/valuations/*
+!assets/images/uploads/valuations/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Composer (if used later)
+vendor/
+composer.lock
+
+# Node modules (if used later)
+node_modules/
+package-lock.json
+
+# Session files
+sessions/
+database/
+.kiro/
+docs/
+logs/
